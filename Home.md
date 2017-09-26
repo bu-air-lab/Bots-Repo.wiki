@@ -1,0 +1,36 @@
+## Human-UAV-UGV Collaboration & Interaction 
+
+**Description:**  
+
+This project makes use of ROS (Robot Operating System) to develop software that would enable robots and humans to communicate to one another using verbal commands and visuals. 
+
+**Objectives:**
+
+* The aerial vehicle will locate and land on the ground vehicle. 
+* The ground will locate and drive towards the human. 
+* At the command of the human, the aerial vehicle will use its camera to take a picture. 
+
+**Resources:**  
+
+http://www.robotics.stanford.edu/~ang/papers/icraoss09-ROS.pdf  
+A Robot Operating System research paper from the Computer Science of Stanford University. 
+
+**Project Documentation:**  
+
+_September 18th 2017_  
+
+Tasks:  
+
+* Download/Update to Ubuntu 16.04
+* Read the ROS research paper from Stanford
+* Install ROS Kinetic 
+* Complete the  first 7 ROS Tutorials
+
+_September 25th 2017_  
+
+Tasks:  
+
+* Verify Gazebo installation
+* Add appropriate URDFs to simulation world
+* Complete ROS Tutorials 8 - 15 
+
