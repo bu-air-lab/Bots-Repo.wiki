@@ -11,7 +11,7 @@ _September 25th 2017_
 
 Tasks:  
 
-* Verify Gazebo installation
+* Verify Gazebo installation - should be included in ROS install
 * Add appropriate URDFs to simulation world
 * Complete ROS Tutorials 8 - 15 
 
