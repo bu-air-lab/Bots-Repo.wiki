@@ -2,7 +2,7 @@ _September 18th 2017_
 
 Tasks:  
 
-* Download/Update to Ubuntu 16.04
+* Download/Update to [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
 * Read the ROS research paper from Stanford
 * Install ROS Kinetic 
 * Complete the  first 7 ROS Tutorials
