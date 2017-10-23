@@ -44,3 +44,10 @@ Tasks:
 * Add appropriate URDFs to simulation world
 * Complete ROS Tutorials 8 - 15 
 
+_October 16th 2017_
+
+Tasks:
+
+* Continue working to make use of Gazebo with multiple URDF/XACRO files
+* Prepare and present [project proposal](https://docs.google.com/presentation/d/19tvWdWkaTqEmu1AvEQN3HGE8nqJHylhWLpi1R12KxGE/edit?usp=sharing)
+
