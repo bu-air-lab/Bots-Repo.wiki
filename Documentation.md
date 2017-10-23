@@ -4,7 +4,7 @@ Tasks:
 
 * Download/Update to [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
 * Read the [ROS research paper from Stanford](http://www.robotics.stanford.edu/~ang/papers/icraoss09-ROS.pdf)
-* Install ROS Kinetic 
+* Install [ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 * Complete the  first 7 ROS Tutorials
 
 _September 25th 2017_  
